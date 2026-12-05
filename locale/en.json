@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Background job windows",
+    "description": "Opens every background job of a chat in its own floating window. The terminal button in the chat header lists the chat's background jobs (status, duration, retained output size); selecting a row opens that job's window, selecting it again closes it, and the footer opens or closes them all. Each window streams the job's full output and follows the tail, shows life-cycle state and exit detail, and can be dragged, resized, maximized, and closed independently. Each chat keeps its own layout: switching chats hides the previous chat's windows and shows the new chat's ones, and the layout, position, and size survive a reload or an app restart. Uses the same client job streams as the built-in background-task list; nothing is sent anywhere."
+  }
+}
