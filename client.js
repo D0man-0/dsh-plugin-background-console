@@ -781,9 +781,8 @@ window.__ModuleLoader__.load({
 
     /** Header trigger: the chat's background jobs, one window each. */
     function JobsAction(props) {
-      const { sessionId, t, jobs, api, useWindows, useSessions } = props
+      const { sessionId, t, jobs, api, useWindows } = props
       const windows = useWindows(state => state.windows)
-      const summary = useSessions(state => (sessionId === undefined ? undefined : state.byId[sessionId]))
       const snapshot = useSyncExternalStore(
         useCallback(callback => jobs.state.subscribe(callback), [jobs]),
         useCallback(() => jobs.state.getSnapshot(), [jobs]),
