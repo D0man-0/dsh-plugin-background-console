@@ -6,11 +6,11 @@
   "author": "Doman_ <potrusaevd@gmail.com>",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/OWNER/dsh-plugin-background-console.git"
+    "url": "git+https://github.com/D0man-0/dsh-plugin-background-console.git"
   },
-  "homepage": "https://github.com/OWNER/dsh-plugin-background-console#readme",
+  "homepage": "https://github.com/D0man-0/dsh-plugin-background-console#readme",
   "bugs": {
-    "url": "https://github.com/OWNER/dsh-plugin-background-console/issues"
+    "url": "https://github.com/D0man-0/dsh-plugin-background-console/issues"
   },
   "type": "module",
   "icon": "./icon.svg",

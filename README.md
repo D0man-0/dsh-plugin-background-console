@@ -7,7 +7,7 @@
 One floating window per background job, opened from the chat header: the same
 interaction as the subagent windows, applied to background work.
 
-[![CI](https://github.com/OWNER/dsh-plugin-background-console/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/dsh-plugin-background-console/actions/workflows/ci.yml)
+[![CI](https://github.com/D0man-0/dsh-plugin-background-console/actions/workflows/ci.yml/badge.svg)](https://github.com/D0man-0/dsh-plugin-background-console/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![DSH 0.2.2-rc.5+](https://img.shields.io/badge/DSH-0.2.2--rc.5%2B-4f46e5)
 
@@ -44,7 +44,7 @@ In DSH open **Plugins → Add plugin**, paste the repository link, and press
 **Install**:
 
 ```
-https://github.com/OWNER/dsh-plugin-background-console
+https://github.com/D0man-0/dsh-plugin-background-console
 ```
 
 When the install finishes, choose **Enable now** (or keep **Background job
@@ -118,7 +118,7 @@ unaffected.
 ### Установка
 
 В DSH откройте «Плагины» → «Добавить плагин», вставьте
-`https://github.com/OWNER/dsh-plugin-background-console` (или укажите путь к
+`https://github.com/D0man-0/dsh-plugin-background-console` (или укажите путь к
 папке клона с `package.json`) и подтвердите установку; затем включите
 **Окна фоновых задач**.
 
@@ -175,4 +175,4 @@ and window/layout behaviour. CI runs the same checks on Node 20, 22, and 24.
 ## Feedback
 
 Found a bug or have an idea? Open an issue at
-[github.com/OWNER/dsh-plugin-background-console/issues](https://github.com/OWNER/dsh-plugin-background-console/issues).
+[github.com/D0man-0/dsh-plugin-background-console/issues](https://github.com/D0man-0/dsh-plugin-background-console/issues).
